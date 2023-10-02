@@ -3,6 +3,7 @@
 Nesta seção constam todos os protótipos e dados do design do sistema, e o projeto em figma.
 
 # Protótipo de baixo nível
+![projeto baixo nivel](https://github.com/Grupo-AGES/Sprint2-Clima/assets/112987626/bf0c6619-67f5-494e-ace5-c9da6f49904d)
 
 
 # Figma
