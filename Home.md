@@ -1,8 +1,4 @@
-Welcome to the Sprint2-Clima wiki!
+Bem vindos a Wiki da Equipe 2 do Sprint 2 do Grupo de Estudos da Ages 2023/2
 
-Authors!
-
-| [<img loading="lazy" src="https://avatars.githubusercontent.com/u/112987626?v=4" width=115><br><sub>Matheus Melo</sub>](https://github.com/mtsmelo95) | | [<img loading="lazy" src="https://avatars.githubusercontent.com/u/112987626?v=4" width=115><br><sub>Killian Domingues</sub>](https://github.com/KillianDB) |
-| [<img loading="lazy" src="https://avatars.githubusercontent.com/u/112987626?v=4" width=115><br><sub>Isadora Camargo</sub>](https://github.com/isadoracamarg) |
-
+Nomes: Killian Domingues, Matheus Melo, Isadora Camargo.
 
